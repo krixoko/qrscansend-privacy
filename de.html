@@ -57,18 +57,21 @@
 
   <h2>Verlauf und Einstellungen bleiben auf deinem Gerät</h2>
   <p>Gescannte und erstellte Codes, Notizen, Favoriten, Sendeziele, Zustellstatus und Einstellungen liegen nur im privaten App-Speicher. Den Verlauf kannst du in den Einstellungen abschalten. Codes zum Einrichten von Authenticator-Apps (<code>otpauth://</code>) werden angezeigt, aber nie gespeichert. Ist die Android-Sicherung für dein Google-Konto aktiv, kann Android diese Daten in die Gerätesicherung aufnehmen, die Google für dich speichert; das steuerst du in den Systemeinstellungen.</p>
+  <p>Abgleichlisten, die du importierst oder einfügst (Codes und optionale Namen), und deine Haken liegen ebenso nur im privaten App-Speicher. Eine Datei, die du zum Import auswählst, liest die App einmal und behält sie nicht.</p>
   <p>Die Link-Prüfung, die vor verdächtigen Links warnt, läuft vollständig auf deinem Gerät.</p>
 
   <h2>Scans senden (Webhooks und E-Mail)</h2>
   <p>Die App sendet einen Scan nur an ein Ziel, das du selbst einträgst – wenn du darauf tippst oder automatisch, falls du für dieses Ziel „Automatisch senden“ einschaltest. Die Anfrage geht direkt von deinem Handy an diese Adresse und enthält Codetext, Format, Typ, Uhrzeit, deine Notiz, die Modellbezeichnung des Geräts und, falls angegeben, deine eigenen Header. Der Entwickler betreibt diese Ziele nicht und erhält nichts. Für die dorthin gesendeten Daten ist der Betreiber des Ziels verantwortlich. Bei E-Mail-Zielen öffnet die App nur deine E-Mail-App mit einer vorbereiteten Nachricht.</p>
+  <p>Fertige Ziele (Telegram, Discord, Slack, Microsoft Teams, Google Chat, Mattermost, Rocket.Chat, ntfy, Google Sheets, Home Assistant, IFTTT, Zapier, Make, n8n) funktionieren genauso: Die App trägt nur Adresse und Nachrichtenformat für den Dienst ein, den du mit deinem eigenen Bot-Token, deiner Webhook-Adresse oder deinem Skript einrichtest. Die Nachricht enthält dann zusätzlich eine lesbare Fassung des Inhalts, etwa Netzwerkname und Passwort eines WLAN-Codes. Tippst du bei Telegram auf „Meinen Chat finden“, fragt die App mit deinem Bot-Token bei Telegram nach, welche Chats deinem Bot geschrieben haben. Bot-Token und Webhook-Adressen bleiben im privaten App-Speicher.</p>
 
   <h2>Links, Suchen und andere Apps</h2>
-  <p>Wenn du eine Aktion antippst, übergibt die App Daten an eine App oder Website deiner Wahl: Link öffnen, Web- oder Produktsuche (zum Beispiel Google, Open Food Facts, Open Library, Amazon oder eBay), eigene Suchlinks, Karten, Telefon, SMS, E-Mail, Kalender oder Kontakte. Im Hintergrund schlägt die App keine Produkte nach. Diese Dienste verarbeiten die Daten nach ihren eigenen Datenschutzbestimmungen.</p>
+  <p>Wenn du eine Aktion antippst, übergibt die App Daten an eine App oder Website deiner Wahl: Link öffnen, Web- oder Produktsuche (zum Beispiel Google, Open Food Facts, Open Library, Amazon oder eBay), eigene Suchlinks, Karten, Telefon, SMS, E-Mail, Kalender oder Kontakte. Diese Dienste verarbeiten die Daten nach ihren eigenen Datenschutzbestimmungen.</p>
+  <p><strong>Produktinfo.</strong> Nur wenn du auf „Produktinfo abrufen“ tippst, sendet die App die Barcode-Nummer direkt an <a href="https://world.openfoodfacts.org/privacy">Open Food Facts</a> (Lebensmittel und Getränke; Verein Open Food Facts, Frankreich) oder bei Büchern an <a href="https://archive.org/about/terms">Open Library</a> (Internet Archive, USA) und lädt das Produktfoto von dort. Außer der Nummer enthält die Anfrage nur App-Name und Version sowie, wie jede Webanfrage, deine IP-Adresse. Im Hintergrund schlägt die App nie Produkte nach, und der Entwickler erhält nichts.</p>
 
   <h2>Berechtigungen auf dem Gerät</h2>
   <ul>
     <li><strong>Kamera (<code>CAMERA</code>):</strong> zum Scannen. Wird beim ersten Öffnen des Scanners abgefragt; du kannst stattdessen Bilder scannen.</li>
-    <li><strong>Netzwerkzugriff (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> für deine Webhook-Ziele sowie für Google AdMob, die User Messaging Platform und Google Play Billing.</li>
+    <li><strong>Netzwerkzugriff (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> für deine Sendeziele, von dir gestartete Produktabfragen sowie für Google AdMob, die User Messaging Platform und Google Play Billing.</li>
     <li><strong>WLAN-Status (<code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_STATE</code>):</strong> um ein Netz aus einem gescannten WLAN-Code hinzuzufügen, wenn du auf Verbinden tippst.</li>
     <li><strong>Vibration (<code>VIBRATE</code>):</strong> kurze Rückmeldung nach einem Scan.</li>
   </ul>

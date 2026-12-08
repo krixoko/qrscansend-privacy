@@ -57,18 +57,21 @@
 
   <h2>History and settings stay on your device</h2>
   <p>Scanned and created codes, notes, favourites, send targets, delivery status and settings are stored only in private app storage. You can switch the history off in Settings. Codes that set up authenticator apps (<code>otpauth://</code>) are shown but never saved. If Android backup is switched on for your Google account, Android may include this data in the device backup Google stores for you; you control this in your phone settings.</p>
+  <p>Check lists you import or paste (codes and optional names) and the ticks you set are stored the same way, only in private app storage. A file you pick for import is read once and not kept.</p>
   <p>The link check that warns about suspicious links runs entirely on your device.</p>
 
   <h2>Sending scans (webhooks and email)</h2>
   <p>The app sends a scan only to a destination that you enter yourself, either when you tap it or automatically if you switch on Auto-send for that target. The request goes directly from your phone to that address and contains the code text, format, type, time, your note, the device model name and, if you add them, your own headers. The developer does not operate these destinations and receives nothing. The operator of the destination is responsible for the data you send there. For email targets the app only opens your email app with a prepared message.</p>
+  <p>Ready-made destinations (Telegram, Discord, Slack, Microsoft Teams, Google Chat, Mattermost, Rocket.Chat, ntfy, Google Sheets, Home Assistant, IFTTT, Zapier, Make, n8n) work the same way: the app only fills in the address and message format for the service you set up with your own bot token, webhook address or script. Messages then also contain a readable version of the content, for example the network name and password of a Wi-Fi code. When you tap &ldquo;Find my chat&rdquo; for Telegram, the app asks Telegram with your bot token which chats have written to your bot. Bot tokens and webhook addresses stay in private app storage.</p>
 
   <h2>Links, searches and other apps</h2>
-  <p>When you tap an action, the app hands data to another app or website you chose: opening a link, a web or product search (for example Google, Open Food Facts, Open Library, Amazon or eBay), your own search links, maps, dialer, SMS, email, calendar or contacts. The app does not look up products in the background. Those services process the data under their own privacy policies.</p>
+  <p>When you tap an action, the app hands data to another app or website you chose: opening a link, a web or product search (for example Google, Open Food Facts, Open Library, Amazon or eBay), your own search links, maps, dialer, SMS, email, calendar or contacts. Those services process the data under their own privacy policies.</p>
+  <p><strong>Product information.</strong> Only when you tap &ldquo;Look up product info&rdquo; does the app send the barcode number directly to <a href="https://world.openfoodfacts.org/privacy">Open Food Facts</a> (food and drink; Open Food Facts association, France) or, for books, to <a href="https://archive.org/about/terms">Open Library</a> (Internet Archive, USA), and load the product photo from that service. Besides the number, the request contains only the app name and version and your IP address, as with any web request. The app never looks up products in the background, and the developer receives nothing.</p>
 
   <h2>Permissions used on device</h2>
   <ul>
     <li><strong>Camera (<code>CAMERA</code>):</strong> to scan codes. Requested when you first open the scanner; you can scan images instead.</li>
-    <li><strong>Network access (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> for your webhook targets and for Google AdMob, the User Messaging Platform and Google Play Billing.</li>
+    <li><strong>Network access (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> for your send targets, product lookups you start, and for Google AdMob, the User Messaging Platform and Google Play Billing.</li>
     <li><strong>Wi-Fi state (<code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_STATE</code>):</strong> to add a network from a scanned Wi-Fi code when you tap Connect.</li>
     <li><strong>Vibration (<code>VIBRATE</code>):</strong> short feedback after a scan.</li>
   </ul>
