@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Privacy policy for QR Scan &amp; Send</title>
+  <link rel="canonical" href="https://krixoko.github.io/qrscansend-privacy/">
+  <link rel="alternate" hreflang="de" href="https://krixoko.github.io/qrscansend-privacy/de.html">
+  <link rel="alternate" hreflang="en" href="https://krixoko.github.io/qrscansend-privacy/">
+  <link rel="alternate" hreflang="x-default" href="https://krixoko.github.io/qrscansend-privacy/">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #F4F6FA;
+      --fg: #0A0D14;
+      --muted: #4A5363;
+      --accent: #0A6CC2;
+      --hairline: rgba(10, 13, 20, 0.12);
+      font: 17px/1.65 system-ui, -apple-system, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0A0D14;
+        --fg: #E9EDF3;
+        --muted: #A3ADBD;
+        --accent: #5AB9FC;
+        --hairline: rgba(233, 237, 243, 0.14);
+      }
+    }
+    body { max-width: 46rem; margin: 2.5rem auto; padding: 0 1.25rem 3rem; background: var(--bg); color: var(--fg); }
+    nav { display: flex; justify-content: flex-end; padding-bottom: 1rem; border-bottom: 1px solid var(--hairline); margin-bottom: 1.75rem; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    h1, h2 { line-height: 1.25; }
+    h2 { margin-top: 2rem; font-size: 1.25rem; }
+    .meta { color: var(--muted); }
+    address { font-style: normal; }
+  </style>
+</head>
+<body>
+<nav><a href="de.html" hreflang="de">Deutsch</a></nav>
+<main>
+  <h1>Privacy policy for QR Scan &amp; Send</h1>
+  <p class="meta">Last updated 8 December 2026</p>
+
+  <h2>Controller and contact</h2>
+  <address>
+    Alex Ovcinnikov<br>
+    c/o IP-Management #6542<br>
+    Ludwig-Erhard-Straße 18<br>
+    20459 Hamburg, Germany<br>
+    <a href="mailto:kroxoko@gmail.com">kroxoko@gmail.com</a>
+  </address>
+
+  <h2>Scanning happens on your device</h2>
+  <p>QR Scan &amp; Send reads codes from the camera picture, from images and from PDF files on your phone. Decoding uses an on-device library (zxing-cpp); camera frames, images and PDFs are not stored by the app and are never sent to the developer. The camera is only active while the scan screen is open.</p>
+  <p>Images and PDFs reach the app only when you pick them in the Android photo picker or file picker, or share them to the app. The app has no general access to your photos or files.</p>
+
+  <h2>History and settings stay on your device</h2>
+  <p>Scanned and created codes, notes, favourites, send targets, delivery status and settings are stored only in private app storage. You can switch the history off in Settings. Codes that set up authenticator apps (<code>otpauth://</code>) are shown but never saved. If Android backup is switched on for your Google account, Android may include this data in the device backup Google stores for you; you control this in your phone settings.</p>
+  <p>The link check that warns about suspicious links runs entirely on your device.</p>
+
+  <h2>Sending scans (webhooks and email)</h2>
+  <p>The app sends a scan only to a destination that you enter yourself, either when you tap it or automatically if you switch on Auto-send for that target. The request goes directly from your phone to that address and contains the code text, format, type, time, your note, the device model name and, if you add them, your own headers. The developer does not operate these destinations and receives nothing. The operator of the destination is responsible for the data you send there. For email targets the app only opens your email app with a prepared message.</p>
+
+  <h2>Links, searches and other apps</h2>
+  <p>When you tap an action, the app hands data to another app or website you chose: opening a link, a web or product search (for example Google, Open Food Facts, Open Library, Amazon or eBay), your own search links, maps, dialer, SMS, email, calendar or contacts. The app does not look up products in the background. Those services process the data under their own privacy policies.</p>
+
+  <h2>Permissions used on device</h2>
+  <ul>
+    <li><strong>Camera (<code>CAMERA</code>):</strong> to scan codes. Requested when you first open the scanner; you can scan images instead.</li>
+    <li><strong>Network access (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> for your webhook targets and for Google AdMob, the User Messaging Platform and Google Play Billing.</li>
+    <li><strong>Wi-Fi state (<code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_STATE</code>):</strong> to add a network from a scanned Wi-Fi code when you tap Connect.</li>
+    <li><strong>Vibration (<code>VIBRATE</code>):</strong> short feedback after a scan.</li>
+  </ul>
+  <p>The app does not request access to your contacts, location or storage. When you fill a contact code from your address book, Android lets the app read only the one contact you pick.</p>
+
+  <h2>Advertising and consent</h2>
+  <p>The free version shows an anchored adaptive Google AdMob banner in the History and Create screens only, never over the camera, a scan result or a full-screen code. Google may process IP addresses, approximate location, device or advertising identifiers, ad interactions and diagnostics to deliver, measure and protect ads. See <a href="https://policies.google.com/privacy">Google’s privacy policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from partner apps</a>.</p>
+  <p>The Google User Messaging Platform checks on startup whether consent is required in your region. Ads are requested only after that check allows it (Article 6(1)(a) GDPR where consent applies). Where privacy options apply, you can review or withdraw your choices at any time under <strong>Settings → Privacy options for ads</strong>.</p>
+
+  <h2>One-time purchase (Remove ads)</h2>
+  <p>Google Play processes the optional one-time purchase <em>Remove ads</em> (<code>remove_ads</code>) through your Google Play account. The app receives only the purchase confirmation and entitlement status needed to remove the banner (Article 6(1)(b) GDPR). Payment details stay with Google Play.</p>
+
+  <h2>Deletion, children and your rights</h2>
+  <p>You can delete single scans, selections or the whole history in the app, delete send targets, or remove all app data by clearing the app storage or uninstalling it. The app is not directed at children under 13 (or the applicable local minimum age).</p>
+  <p>GitHub Pages hosts this page and processes technical connection data such as IP addresses; this page uses no analytics or advertising scripts. If you email the controller, your address and message are used only to answer your request. Under the GDPR you have the right of access, rectification, erasure, restriction, data portability, objection and to lodge a complaint with a supervisory authority.</p>
+</main>
+</body>
+</html>
